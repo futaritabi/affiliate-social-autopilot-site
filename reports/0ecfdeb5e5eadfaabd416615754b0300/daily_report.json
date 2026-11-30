@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T23:31:38.416719+09:00",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T23:32:17.214309+09:00",
+  "date": "2026-11-30",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が383時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が407時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -36,21 +36,21 @@
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=goods-live:10000228 slot=08:30)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=08:30)",
         "slot": "08:30"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=goods-live:10000228 slot=13:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=13:00)",
         "slot": "13:00"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=goods-live:10000228 slot=18:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=18:00)",
         "slot": "18:00"
       }
     ],
@@ -143,51 +143,52 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "kyousaiminomura:10000075"
+          "item_code": "attenir:10000252"
         },
         {
-          "item_code": "libec-webshop:10000633"
+          "item_code": "biolucia:10000004"
         },
         {
-          "item_code": "masuyone:10000016"
+          "item_code": "brighte-onlineshop:10000000"
         },
         {
-          "item_code": "pricon:10003151"
+          "item_code": "excitech:10000407"
         },
         {
-          "item_code": "quads:10000095"
+          "item_code": "kurashido:10000448"
         },
         {
-          "item_code": "roomy:10018139"
+          "item_code": "scope:10086833"
         },
         {
-          "item_code": "scope:10052257"
+          "item_code": "selectshopmint:10000069"
         },
         {
-          "item_code": "teamo:10001200"
+          "item_code": "sorekani:10000055"
         }
       ],
       "by_genre": [
         {
-          "genre_label": "食品",
-          "count": 2
+          "genre_label": "美容・コスメ・香水",
+          "count": 4
         },
         {
-          "genre_label": "全ジャンル",
-          "count": 3
-        },
-        {
-          "genre_label": "家電",
+          "genre_label": "日用品雑貨・文房具・手芸",
           "count": 2
         },
         {
           "genre_label": "キッチン用品・食器・調理器具",
           "count": 1
+        },
+        {
+          "genre_label": "食品",
+          "count": 1
         }
       ],
       "by_selection_source": {
-        "explore": 3,
-        "market": 5
+        "market": 5,
+        "rising": 1,
+        "explore": 2
       },
       "impressions_available": false,
       "impressions": null,
@@ -196,34 +197,17 @@
     }
   },
   "room": {
-    "candidate_today": 1,
+    "candidate_today": 0,
     "approved_today": 0,
     "completed_today": 0,
     "extended": {
-      "candidate_to_completed_rate": 0.0,
-      "candidate_to_completed_rate_available": true,
-      "by_item": [
-        {
-          "item_code": "libec-webshop:10000633",
-          "rank": 16,
-          "market_demand_score": 41.64
-        }
-      ],
-      "by_genre": [
-        {
-          "genre_label": "全ジャンル",
-          "count": 1
-        }
-      ],
-      "by_selection_source": {
-        "explore": 1
-      },
-      "rank_list": [
-        16
-      ],
-      "market_demand_score_list": [
-        41.64
-      ],
+      "candidate_to_completed_rate": null,
+      "candidate_to_completed_rate_available": false,
+      "by_item": [],
+      "by_genre": [],
+      "by_selection_source": {},
+      "rank_list": [],
+      "market_demand_score_list": [],
       "rising_count": 0
     }
   },
@@ -310,9 +294,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 10,
-      "rising": 0,
-      "explore": 5
+      "market": 11,
+      "rising": 1,
+      "explore": 3
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -323,11 +307,19 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "家電",
-          "count": 5
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 3
         },
         {
-          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_label": "美容・コスメ・香水",
+          "count": 6
+        },
+        {
+          "genre_label": "家電",
+          "count": 1
+        },
+        {
+          "genre_label": "unknown",
           "count": 2
         },
         {
@@ -335,12 +327,8 @@
           "count": 2
         },
         {
-          "genre_label": "unknown",
-          "count": 4
-        },
-        {
           "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2
+          "count": 1
         }
       ],
       "top_market_demand": [
@@ -424,9 +412,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 10,
-        "rising": 0,
-        "explore": 5
+        "market": 11,
+        "rising": 1,
+        "explore": 3
       },
       "market_ranking_available": true
     }
@@ -461,7 +449,7 @@
     "links_total": 107,
     "target_products_total": 1739,
     "buttons_live": 107,
-    "site_day": "2026-11-29",
+    "site_day": "2026-11-30",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1632,
