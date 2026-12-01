@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T23:32:17.214309+09:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T23:31:33.116656+09:00",
+  "date": "2026-12-01",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が407時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が431時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -36,27 +36,27 @@
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=08:30)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=rakuten24:10947941 slot=08:30)",
         "slot": "08:30"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=13:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=rakuten24:10947941 slot=13:00)",
         "slot": "13:00"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=fracora:10000002 slot=18:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=rakuten24:10947941 slot=18:00)",
         "slot": "18:00"
       }
     ],
     "slot_other": 0,
     "posts_today": 0,
-    "posts_month": 165,
+    "posts_month": 0,
     "success": 0,
     "failed": 3,
     "skipped_duplicate": 0,
@@ -143,41 +143,45 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "attenir:10000252"
+          "item_code": "a-price:10783843"
         },
         {
-          "item_code": "biolucia:10000004"
+          "item_code": "akol:10001104"
         },
         {
-          "item_code": "brighte-onlineshop:10000000"
+          "item_code": "mpowjapan:10000823"
         },
         {
-          "item_code": "excitech:10000407"
+          "item_code": "scope:10052258"
         },
         {
-          "item_code": "kurashido:10000448"
+          "item_code": "scope:10108232"
         },
         {
-          "item_code": "scope:10086833"
+          "item_code": "scope:10108500"
         },
         {
-          "item_code": "selectshopmint:10000069"
+          "item_code": "selectshopmint:10000057"
         },
         {
-          "item_code": "sorekani:10000055"
+          "item_code": "yama-oatmeal-institute:10000026"
         }
       ],
       "by_genre": [
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 4
-        },
-        {
-          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_label": "家電",
           "count": 2
         },
         {
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 1
+        },
+        {
           "genre_label": "キッチン用品・食器・調理器具",
+          "count": 3
+        },
+        {
+          "genre_label": "美容・コスメ・香水",
           "count": 1
         },
         {
@@ -187,8 +191,7 @@
       ],
       "by_selection_source": {
         "market": 5,
-        "rising": 1,
-        "explore": 2
+        "explore": 3
       },
       "impressions_available": false,
       "impressions": null,
@@ -294,9 +297,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 11,
-      "rising": 1,
-      "explore": 3
+      "market": 9,
+      "rising": 0,
+      "explore": 6
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -307,19 +310,11 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_label": "家電",
           "count": 3
         },
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 6
-        },
-        {
-          "genre_label": "家電",
-          "count": 1
-        },
-        {
-          "genre_label": "unknown",
+          "genre_label": "日用品雑貨・文房具・手芸",
           "count": 2
         },
         {
@@ -328,7 +323,15 @@
         },
         {
           "genre_label": "キッチン用品・食器・調理器具",
+          "count": 4
+        },
+        {
+          "genre_label": "unknown",
           "count": 1
+        },
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 3
         }
       ],
       "top_market_demand": [
@@ -412,9 +415,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 11,
-        "rising": 1,
-        "explore": 3
+        "market": 9,
+        "rising": 0,
+        "explore": 6
       },
       "market_ranking_available": true
     }
@@ -449,7 +452,7 @@
     "links_total": 107,
     "target_products_total": 1739,
     "buttons_live": 107,
-    "site_day": "2026-11-30",
+    "site_day": "2026-12-01",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1632,
@@ -488,8 +491,8 @@
   "rakuten": {
     "today_sales": 0.0,
     "today_reward": 0.0,
-    "month_sales": 5560.0,
-    "month_reward": 429.0,
+    "month_sales": 0.0,
+    "month_reward": 0.0,
     "last_import": "2026-11-14 00:07",
     "import_stale": true,
     "sales_available": true
