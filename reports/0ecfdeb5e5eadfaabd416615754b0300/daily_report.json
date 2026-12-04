@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T23:31:31.000475+09:00",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T23:32:20.284851+09:00",
+  "date": "2026-12-04",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が479時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が503時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -143,51 +143,55 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "attenir:10000250"
+          "item_code": "aurelie-tokyo:10000061"
         },
         {
-          "item_code": "eleking:10048680"
+          "item_code": "bobbibrown:10001622"
         },
         {
-          "item_code": "jcrops:10008581"
+          "item_code": "bousaikan:10005326"
         },
         {
-          "item_code": "kitchenavi:10000419"
+          "item_code": "coconial:10003230"
         },
         {
-          "item_code": "larocheposay:10000039"
+          "item_code": "e-kit:10042679"
         },
         {
-          "item_code": "mtgec-beauty:10002091"
+          "item_code": "kouragumi:10000207"
         },
         {
-          "item_code": "ohora:10004243"
+          "item_code": "mtgec-beauty:10002142"
         },
         {
-          "item_code": "scope:10005932"
+          "item_code": "roomy:10015766"
         }
       ],
       "by_genre": [
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 4
+          "count": 2
+        },
+        {
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 1
         },
         {
           "genre_label": "家電",
+          "count": 3
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
           "count": 1
         },
         {
           "genre_label": "食品",
           "count": 1
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2
         }
       ],
       "by_selection_source": {
-        "market": 6,
-        "explore": 2
+        "market": 5,
+        "explore": 3
       },
       "impressions_available": false,
       "impressions": null,
@@ -293,9 +297,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 8,
+      "market": 9,
       "rising": 0,
-      "explore": 7
+      "explore": 6
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -306,24 +310,24 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 6
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 4
-        },
-        {
-          "genre_label": "家電",
-          "count": 2
-        },
-        {
           "genre_label": "食品",
           "count": 2
         },
         {
+          "genre_label": "美容・コスメ・香水",
+          "count": 3
+        },
+        {
           "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 1
+          "count": 2
+        },
+        {
+          "genre_label": "家電",
+          "count": 3
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
+          "count": 5
         }
       ],
       "top_market_demand": [
@@ -407,9 +411,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 8,
+        "market": 9,
         "rising": 0,
-        "explore": 7
+        "explore": 6
       },
       "market_ranking_available": true
     }
@@ -444,7 +448,7 @@
     "links_total": 107,
     "target_products_total": 1739,
     "buttons_live": 107,
-    "site_day": "2026-12-03",
+    "site_day": "2026-12-04",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1632,
