@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T23:32:20.284851+09:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T23:31:18.709548+09:00",
+  "date": "2026-12-05",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が503時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が527時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -36,21 +36,21 @@
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=sakai-fukui:10027826 slot=08:30)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=plantz:10180660 slot=08:30)",
         "slot": "08:30"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=sakai-fukui:10027826 slot=13:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=plantz:10180660 slot=13:00)",
         "slot": "13:00"
       },
       {
         "status": "api_failure",
         "planned": 3,
         "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=sakai-fukui:10027826 slot=18:00)",
+        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=plantz:10180660 slot=18:00)",
         "slot": "18:00"
       }
     ],
@@ -143,46 +143,46 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "aurelie-tokyo:10000061"
+          "item_code": "enetroom:10129383"
         },
         {
-          "item_code": "bobbibrown:10001622"
+          "item_code": "irisplaza-r:10154813"
         },
         {
-          "item_code": "bousaikan:10005326"
+          "item_code": "r1-shop:10000062"
         },
         {
-          "item_code": "coconial:10003230"
+          "item_code": "scope:10069461"
         },
         {
-          "item_code": "e-kit:10042679"
+          "item_code": "selectshopmint:10000054"
         },
         {
-          "item_code": "kouragumi:10000207"
+          "item_code": "sfd-ymt:10000345"
         },
         {
-          "item_code": "mtgec-beauty:10002142"
+          "item_code": "vesync:10000022"
         },
         {
-          "item_code": "roomy:10015766"
+          "item_code": "yunth:10000000"
         }
       ],
       "by_genre": [
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 2
+          "genre_label": "家電",
+          "count": 3
         },
         {
           "genre_label": "日用品雑貨・文房具・手芸",
           "count": 1
         },
         {
-          "genre_label": "家電",
-          "count": 3
-        },
-        {
           "genre_label": "キッチン用品・食器・調理器具",
           "count": 1
+        },
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 2
         },
         {
           "genre_label": "食品",
@@ -190,8 +190,10 @@
         }
       ],
       "by_selection_source": {
-        "market": 5,
-        "explore": 3
+        "market": 2,
+        "explore": 3,
+        "rising": 2,
+        "amazon_safe": 1
       },
       "impressions_available": false,
       "impressions": null,
@@ -297,9 +299,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 9,
-      "rising": 0,
-      "explore": 6
+      "market": 8,
+      "rising": 4,
+      "explore": 3
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -310,24 +312,24 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
+          "genre_label": "unknown",
+          "count": 6
+        },
+        {
+          "genre_label": "家電",
+          "count": 1
+        },
+        {
           "genre_label": "食品",
+          "count": 5
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
           "count": 2
         },
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 3
-        },
-        {
-          "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 2
-        },
-        {
-          "genre_label": "家電",
-          "count": 3
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 5
+          "count": 1
         }
       ],
       "top_market_demand": [
@@ -411,9 +413,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 9,
-        "rising": 0,
-        "explore": 6
+        "market": 8,
+        "rising": 4,
+        "explore": 3
       },
       "market_ranking_available": true
     }
@@ -448,7 +450,7 @@
     "links_total": 107,
     "target_products_total": 1739,
     "buttons_live": 107,
-    "site_day": "2026-12-04",
+    "site_day": "2026-12-05",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1632,
