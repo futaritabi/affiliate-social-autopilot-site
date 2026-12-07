@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T23:31:29.656998+09:00",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07T23:31:11.412333+09:00",
+  "date": "2026-12-07",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が551時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が575時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -143,52 +143,56 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "anuajapan:10000450"
+          "item_code": "c-urban:10001770"
         },
         {
-          "item_code": "at-rescue:10000170"
+          "item_code": "christina:10000000"
         },
         {
-          "item_code": "easyjoy-shop:10000338"
+          "item_code": "fracora:10000002"
         },
         {
-          "item_code": "kitchenavi:10000414"
+          "item_code": "kaguzaku:10006112"
         },
         {
-          "item_code": "kouragumi:10001520"
+          "item_code": "kaguzaku:10006610"
         },
         {
-          "item_code": "kouragumi:10001552"
+          "item_code": "vesync:10000001"
         },
         {
-          "item_code": "scope:10052259"
+          "item_code": "yunth:10000137"
         },
         {
-          "item_code": "sosuke:10000226"
+          "item_code": "zoff:10004562"
         }
       ],
       "by_genre": [
+        {
+          "genre_label": "美容",
+          "count": 3
+        },
+        {
+          "genre_label": "キッチン用品",
+          "count": 2
+        },
+        {
+          "genre_label": "家電",
+          "count": 1
+        },
         {
           "genre_label": "美容・コスメ・香水",
           "count": 1
         },
         {
-          "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 2
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2
-        },
-        {
-          "genre_label": "食品",
-          "count": 3
+          "genre_label": "全ジャンル",
+          "count": 1
         }
       ],
       "by_selection_source": {
-        "market": 4,
-        "rising": 3,
-        "explore": 1
+        "amazon_safe": 6,
+        "explore": 1,
+        "market": 1
       },
       "impressions_available": false,
       "impressions": null,
@@ -197,17 +201,34 @@
     }
   },
   "room": {
-    "candidate_today": 0,
+    "candidate_today": 1,
     "approved_today": 0,
     "completed_today": 0,
     "extended": {
-      "candidate_to_completed_rate": null,
-      "candidate_to_completed_rate_available": false,
-      "by_item": [],
-      "by_genre": [],
-      "by_selection_source": {},
-      "rank_list": [],
-      "market_demand_score_list": [],
+      "candidate_to_completed_rate": 0.0,
+      "candidate_to_completed_rate_available": true,
+      "by_item": [
+        {
+          "item_code": "yunth:10000137",
+          "rank": 19,
+          "market_demand_score": 41.09
+        }
+      ],
+      "by_genre": [
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 1
+        }
+      ],
+      "by_selection_source": {
+        "explore": 1
+      },
+      "rank_list": [
+        19
+      ],
+      "market_demand_score_list": [
+        41.09
+      ],
       "rising_count": 0
     }
   },
@@ -294,9 +315,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 8,
-      "rising": 4,
-      "explore": 3
+      "market": 10,
+      "rising": 0,
+      "explore": 5
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -307,24 +328,28 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 2
-        },
-        {
-          "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 3
-        },
-        {
-          "genre_label": "unknown",
+          "genre_label": "家電",
           "count": 5
         },
         {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 3
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 2
         },
         {
           "genre_label": "食品",
           "count": 2
+        },
+        {
+          "genre_label": "unknown",
+          "count": 3
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
+          "count": 2
+        },
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 1
         }
       ],
       "top_market_demand": [
@@ -408,9 +433,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 8,
-        "rising": 4,
-        "explore": 3
+        "market": 10,
+        "rising": 0,
+        "explore": 5
       },
       "market_ranking_available": true
     }
@@ -443,12 +468,12 @@
   },
   "amazon_phase1": {
     "links_total": 107,
-    "target_products_total": 1739,
+    "target_products_total": 1740,
     "buttons_live": 107,
-    "site_day": "2026-12-06",
+    "site_day": "2026-12-07",
     "new_matches_today": 0,
     "high_confidence_total": 66,
-    "unmatched_total": 1632,
+    "unmatched_total": 1633,
     "match_method_counts": {
       "A": 0,
       "B": 29,
