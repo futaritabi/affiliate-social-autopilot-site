@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T23:31:11.412333+09:00",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08T23:31:11.373670+09:00",
+  "date": "2026-12-08",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が575時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が599時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -17,18 +17,18 @@
       {
         "time": "13:00",
         "planned": 3,
-        "actual": 0,
-        "recovered": 0,
-        "shortfall": 3,
-        "status": "api_failure"
+        "actual": 6,
+        "recovered": 3,
+        "shortfall": 0,
+        "status": "on_target"
       },
       {
         "time": "18:00",
         "planned": 3,
-        "actual": 0,
-        "recovered": 0,
-        "shortfall": 3,
-        "status": "api_failure"
+        "actual": 6,
+        "recovered": 3,
+        "shortfall": 0,
+        "status": "on_target"
       }
     ],
     "slot_status": [
@@ -40,31 +40,92 @@
         "slot": "08:30"
       },
       {
-        "status": "api_failure",
+        "status": "on_target",
         "planned": 3,
-        "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=sakai-fukui:10027826 slot=13:00)",
+        "actual": 6,
+        "detail": "",
         "slot": "13:00"
       },
       {
-        "status": "api_failure",
+        "status": "on_target",
         "planned": 3,
-        "actual": 0,
-        "detail": "Buffer 認証エラー(APIキー無効・BUFFER_API_KEY を更新するまで送信しません) (item_code=sakai-fukui:10027826 slot=18:00)",
+        "actual": 6,
+        "detail": "",
         "slot": "18:00"
       }
     ],
     "slot_other": 0,
-    "posts_today": 0,
-    "posts_month": 0,
-    "success": 0,
-    "failed": 3,
-    "skipped_duplicate": 0,
+    "posts_today": 12,
+    "posts_month": 12,
+    "success": 12,
+    "failed": 1,
+    "skipped_duplicate": 6,
     "daily_cap": 9,
-    "capped": false,
+    "capped": true,
     "clicks": 0,
     "clicks_available": false,
-    "tweets": [],
+    "tweets": [
+      {
+        "id": "2130150940711829621",
+        "url": "https://x.com/1338426867951443968/status/2130150940711829621",
+        "metrics": null
+      },
+      {
+        "id": "2130152199200096292",
+        "url": "https://x.com/1338426867951443968/status/2130152199200096292",
+        "metrics": null
+      },
+      {
+        "id": "2130153457780687112",
+        "url": "https://x.com/1338426867951443968/status/2130153457780687112",
+        "metrics": null
+      },
+      {
+        "id": "2130154715941855245",
+        "url": "https://x.com/1338426867951443968/status/2130154715941855245",
+        "metrics": null
+      },
+      {
+        "id": "2130155974103044214",
+        "url": "https://x.com/1338426867951443968/status/2130155974103044214",
+        "metrics": null
+      },
+      {
+        "id": "2130157232306131156",
+        "url": "https://x.com/1338426867951443968/status/2130157232306131156",
+        "metrics": null
+      },
+      {
+        "id": "2130226856511021453",
+        "url": "https://x.com/1338426867951443968/status/2130226856511021453",
+        "metrics": null
+      },
+      {
+        "id": "2130227696634359960",
+        "url": "https://x.com/1338426867951443968/status/2130227696634359960",
+        "metrics": null
+      },
+      {
+        "id": "2130228954669740391",
+        "url": "https://x.com/1338426867951443968/status/2130228954669740391",
+        "metrics": null
+      },
+      {
+        "id": "2130230213187371367",
+        "url": "https://x.com/1338426867951443968/status/2130230213187371367",
+        "metrics": null
+      },
+      {
+        "id": "2130231471503736845",
+        "url": "https://x.com/1338426867951443968/status/2130231471503736845",
+        "metrics": null
+      },
+      {
+        "id": "2130232729899876773",
+        "url": "https://x.com/1338426867951443968/status/2130232729899876773",
+        "metrics": null
+      }
+    ],
     "extended": {
       "impressions_total": null,
       "impressions_available": false,
@@ -72,7 +133,164 @@
       "engagement_total": null,
       "engagement_available": false,
       "engagement_rate": null,
-      "posts_detail": [],
+      "posts_detail": [
+        {
+          "item_code": "attenir:10000252",
+          "slot": "18:00",
+          "selection_source": "market",
+          "market_demand_score": 73.26,
+          "genre_label": "美容・コスメ・香水",
+          "genre_source": "market_ranking",
+          "dual_coverage": false,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "brighte-onlineshop:10000000",
+          "slot": "18:00",
+          "selection_source": "rising",
+          "market_demand_score": 53.62,
+          "genre_label": "美容・コスメ・香水",
+          "genre_source": "market_ranking",
+          "dual_coverage": false,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "c-urban:10001770",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "美容",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "christina:10000000",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "美容",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "kaguzaku:10006112",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "kaguzaku:10006610",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "plantz:10180660",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "pykespeak:10002322",
+          "slot": "18:00",
+          "selection_source": "market",
+          "market_demand_score": 42.78,
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_source": "product_category",
+          "dual_coverage": false,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "rakuten24:10947941",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "unknown",
+          "genre_source": "unknown",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "roomy:10015932",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "sakai-fukui:10027826",
+          "slot": "13:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "vesync:10000022",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "家電",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        }
+      ],
       "slot_impressions": {
         "08:30": {
           "posts": 0,
@@ -82,24 +300,157 @@
           "engagement_available": false
         },
         "13:00": {
-          "posts": 0,
+          "posts": 6,
           "impressions_total": null,
           "impressions_available": false,
           "engagement_total": null,
           "engagement_available": false
         },
         "18:00": {
-          "posts": 0,
+          "posts": 6,
           "impressions_total": null,
           "impressions_available": false,
           "engagement_total": null,
           "engagement_available": false
         }
       },
-      "by_item": [],
-      "by_genre": [],
-      "by_selection_source": {},
-      "by_market_demand_band": [],
+      "by_item": [
+        {
+          "item_code": "attenir:10000252",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "brighte-onlineshop:10000000",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "c-urban:10001770",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "christina:10000000",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "kaguzaku:10006112",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "kaguzaku:10006610",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "plantz:10180660",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "pykespeak:10002322",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "rakuten24:10947941",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "roomy:10015932",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "sakai-fukui:10027826",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "vesync:10000022",
+          "impressions": null,
+          "engagement": null
+        }
+      ],
+      "by_genre": [
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 2,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "美容",
+          "count": 2,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "キッチン用品",
+          "count": 5,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 1,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "unknown",
+          "count": 1,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "家電",
+          "count": 1,
+          "impressions_total": null,
+          "engagement_total": null
+        }
+      ],
+      "by_selection_source": {
+        "market": {
+          "count": 2,
+          "impressions_total": null,
+          "impressions_avg": null,
+          "engagement_total": null
+        },
+        "rising": {
+          "count": 1,
+          "impressions_total": null,
+          "impressions_avg": null,
+          "engagement_total": null
+        },
+        "amazon_safe": {
+          "count": 9,
+          "impressions_total": null,
+          "impressions_avg": null,
+          "engagement_total": null
+        }
+      },
+      "by_market_demand_band": [
+        {
+          "band": "60-80",
+          "count": 1,
+          "impressions_total": null
+        },
+        {
+          "band": "40-60",
+          "count": 2,
+          "impressions_total": null
+        },
+        {
+          "band": "unknown",
+          "count": 9,
+          "impressions_total": null
+        }
+      ],
       "by_appeal_type_available": false
     }
   },
@@ -143,37 +494,33 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "c-urban:10001770"
+          "item_code": "akol:10000484"
         },
         {
-          "item_code": "christina:10000000"
+          "item_code": "auc-risecreation:10004620"
         },
         {
-          "item_code": "fracora:10000002"
+          "item_code": "beautypark2017:10002719"
         },
         {
-          "item_code": "kaguzaku:10006112"
+          "item_code": "decori:10000575"
         },
         {
-          "item_code": "kaguzaku:10006610"
+          "item_code": "kobe-beauty-labo:10002820"
         },
         {
-          "item_code": "vesync:10000001"
+          "item_code": "omosan:10000665"
         },
         {
-          "item_code": "yunth:10000137"
+          "item_code": "pykespeak:10002322"
         },
         {
-          "item_code": "zoff:10004562"
+          "item_code": "roomy:10015932"
         }
       ],
       "by_genre": [
         {
-          "genre_label": "美容",
-          "count": 3
-        },
-        {
-          "genre_label": "キッチン用品",
+          "genre_label": "日用品雑貨・文房具・手芸",
           "count": 2
         },
         {
@@ -182,17 +529,25 @@
         },
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 1
+          "count": 2
         },
         {
           "genre_label": "全ジャンル",
           "count": 1
+        },
+        {
+          "genre_label": "食品",
+          "count": 1
+        },
+        {
+          "genre_label": "キッチン用品",
+          "count": 1
         }
       ],
       "by_selection_source": {
-        "amazon_safe": 6,
+        "market": 6,
         "explore": 1,
-        "market": 1
+        "amazon_safe": 1
       },
       "impressions_available": false,
       "impressions": null,
@@ -201,34 +556,17 @@
     }
   },
   "room": {
-    "candidate_today": 1,
+    "candidate_today": 0,
     "approved_today": 0,
     "completed_today": 0,
     "extended": {
-      "candidate_to_completed_rate": 0.0,
-      "candidate_to_completed_rate_available": true,
-      "by_item": [
-        {
-          "item_code": "yunth:10000137",
-          "rank": 19,
-          "market_demand_score": 41.09
-        }
-      ],
-      "by_genre": [
-        {
-          "genre_label": "美容・コスメ・香水",
-          "count": 1
-        }
-      ],
-      "by_selection_source": {
-        "explore": 1
-      },
-      "rank_list": [
-        19
-      ],
-      "market_demand_score_list": [
-        41.09
-      ],
+      "candidate_to_completed_rate": null,
+      "candidate_to_completed_rate_available": false,
+      "by_item": [],
+      "by_genre": [],
+      "by_selection_source": {},
+      "rank_list": [],
+      "market_demand_score_list": [],
       "rising_count": 0
     }
   },
@@ -315,9 +653,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 10,
-      "rising": 0,
-      "explore": 5
+      "market": 11,
+      "rising": 1,
+      "explore": 3
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -328,11 +666,19 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "家電",
-          "count": 5
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 3
         },
         {
-          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_label": "美容・コスメ・香水",
+          "count": 6
+        },
+        {
+          "genre_label": "家電",
+          "count": 1
+        },
+        {
+          "genre_label": "unknown",
           "count": 2
         },
         {
@@ -340,15 +686,7 @@
           "count": 2
         },
         {
-          "genre_label": "unknown",
-          "count": 3
-        },
-        {
           "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2
-        },
-        {
-          "genre_label": "美容・コスメ・香水",
           "count": 1
         }
       ],
@@ -433,9 +771,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 10,
-        "rising": 0,
-        "explore": 5
+        "market": 11,
+        "rising": 1,
+        "explore": 3
       },
       "market_ranking_available": true
     }
@@ -470,7 +808,7 @@
     "links_total": 107,
     "target_products_total": 1740,
     "buttons_live": 107,
-    "site_day": "2026-12-07",
+    "site_day": "2026-12-08",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1633,
@@ -490,8 +828,8 @@
     },
     "ambiguous_pending_review": 20,
     "needs_review": 4,
-    "x_dual_coverage_posts_today": 0,
-    "x_rakuten_only_posts_today": 0,
+    "x_dual_coverage_posts_today": 9,
+    "x_rakuten_only_posts_today": 3,
     "clicks_available": false,
     "raw_clicks": 0,
     "unique_clicks": 0,
