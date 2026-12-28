@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T23:31:11.867955+09:00",
-  "date": "2026-12-27",
+  "generated_at": "2026-12-28T23:31:09.620755+09:00",
+  "date": "2026-12-28",
   "anomalies": [
-    "⚠️ 楽天アフィリエイトの売上CSV取込が1055時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
+    "⚠️ 楽天アフィリエイトの売上CSV取込が1079時間前から更新されていません(最終取込: 2026-11-14 00:07)。https://affiliate.rakuten.co.jp/report/ から最新のCSVをダウンロードしてください。"
   ],
   "x": {
     "slots": [
@@ -56,7 +56,7 @@
     ],
     "slot_other": 0,
     "posts_today": 9,
-    "posts_month": 183,
+    "posts_month": 192,
     "success": 9,
     "failed": 0,
     "skipped_duplicate": 9,
@@ -66,48 +66,48 @@
     "clicks_available": false,
     "tweets": [
       {
-        "id": "2136968363372855555",
-        "url": "https://x.com/1338426867951443968/status/2136968363372855555",
+        "id": "2137330750680633549",
+        "url": "https://x.com/1338426867951443968/status/2137330750680633549",
         "metrics": null
       },
       {
-        "id": "2136969621353750822",
-        "url": "https://x.com/1338426867951443968/status/2136969621353750822",
+        "id": "2137332008539902088",
+        "url": "https://x.com/1338426867951443968/status/2137332008539902088",
         "metrics": null
       },
       {
-        "id": "2136970879779180722",
-        "url": "https://x.com/1338426867951443968/status/2136970879779180722",
+        "id": "2137333266831077470",
+        "url": "https://x.com/1338426867951443968/status/2137333266831077470",
         "metrics": null
       },
       {
-        "id": "2137036310447538234",
-        "url": "https://x.com/1338426867951443968/status/2137036310447538234",
+        "id": "2137398698636112057",
+        "url": "https://x.com/1338426867951443968/status/2137398698636112057",
         "metrics": null
       },
       {
-        "id": "2137037568348663866",
-        "url": "https://x.com/1338426867951443968/status/2137037568348663866",
+        "id": "2137399956595945819",
+        "url": "https://x.com/1338426867951443968/status/2137399956595945819",
         "metrics": null
       },
       {
-        "id": "2137038826593771812",
-        "url": "https://x.com/1338426867951443968/status/2137038826593771812",
+        "id": "2137401214652326338",
+        "url": "https://x.com/1338426867951443968/status/2137401214652326338",
         "metrics": null
       },
       {
-        "id": "2137112368115040705",
-        "url": "https://x.com/1338426867951443968/status/2137112368115040705",
+        "id": "2137474803346944437",
+        "url": "https://x.com/1338426867951443968/status/2137474803346944437",
         "metrics": null
       },
       {
-        "id": "2137113066135290079",
-        "url": "https://x.com/1338426867951443968/status/2137113066135290079",
+        "id": "2137475453736616093",
+        "url": "https://x.com/1338426867951443968/status/2137475453736616093",
         "metrics": null
       },
       {
-        "id": "2137114386992906752",
-        "url": "https://x.com/1338426867951443968/status/2137114386992906752",
+        "id": "2137476711948095769",
+        "url": "https://x.com/1338426867951443968/status/2137476711948095769",
         "metrics": null
       }
     ],
@@ -120,7 +120,7 @@
       "engagement_rate": null,
       "posts_detail": [
         {
-          "item_code": "auc-ulmax:10107790",
+          "item_code": "auc-ulmax:10180374",
           "slot": "08:30",
           "selection_source": "amazon_safe",
           "market_demand_score": null,
@@ -133,46 +133,7 @@
           "engagement_available": false
         },
         {
-          "item_code": "c-urban:10014684",
-          "slot": "18:00",
-          "selection_source": "amazon_safe",
-          "market_demand_score": null,
-          "genre_label": "美容",
-          "genre_source": "product_category",
-          "dual_coverage": null,
-          "impressions": null,
-          "impressions_available": false,
-          "engagement": null,
-          "engagement_available": false
-        },
-        {
-          "item_code": "cocodecow:10355230",
-          "slot": "18:00",
-          "selection_source": "amazon_safe",
-          "market_demand_score": null,
-          "genre_label": "食品",
-          "genre_source": "product_category",
-          "dual_coverage": null,
-          "impressions": null,
-          "impressions_available": false,
-          "engagement": null,
-          "engagement_available": false
-        },
-        {
-          "item_code": "dmpl:10001452",
-          "slot": "18:00",
-          "selection_source": "amazon_safe",
-          "market_demand_score": null,
-          "genre_label": "美容",
-          "genre_source": "product_category",
-          "dual_coverage": null,
-          "impressions": null,
-          "impressions_available": false,
-          "engagement": null,
-          "engagement_available": false
-        },
-        {
-          "item_code": "gsk-prime:10004296",
+          "item_code": "c-urban:10014388",
           "slot": "13:00",
           "selection_source": "amazon_safe",
           "market_demand_score": null,
@@ -185,7 +146,7 @@
           "engagement_available": false
         },
         {
-          "item_code": "jetprice:10285916",
+          "item_code": "cocodecow:10831793",
           "slot": "13:00",
           "selection_source": "amazon_safe",
           "market_demand_score": null,
@@ -198,37 +159,76 @@
           "engagement_available": false
         },
         {
-          "item_code": "miraclim:10002777",
+          "item_code": "loveyours:10049229",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "家電",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "murphyshop:10001552",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "キッチン用品",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "tk-kosme:10001176",
+          "slot": "18:00",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "美容",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "tk-kosme:10001398",
+          "slot": "08:30",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "美容",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "tk-kosme:10001598",
+          "slot": "08:30",
+          "selection_source": "amazon_safe",
+          "market_demand_score": null,
+          "genre_label": "美容",
+          "genre_source": "product_category",
+          "dual_coverage": null,
+          "impressions": null,
+          "impressions_available": false,
+          "engagement": null,
+          "engagement_available": false
+        },
+        {
+          "item_code": "yacom-tokyo:10014584",
           "slot": "13:00",
           "selection_source": "amazon_safe",
           "market_demand_score": null,
-          "genre_label": "美容",
-          "genre_source": "product_category",
-          "dual_coverage": null,
-          "impressions": null,
-          "impressions_available": false,
-          "engagement": null,
-          "engagement_available": false
-        },
-        {
-          "item_code": "skindesign:10002146",
-          "slot": "08:30",
-          "selection_source": "amazon_safe",
-          "market_demand_score": null,
-          "genre_label": "美容",
-          "genre_source": "product_category",
-          "dual_coverage": null,
-          "impressions": null,
-          "impressions_available": false,
-          "engagement": null,
-          "engagement_available": false
-        },
-        {
-          "item_code": "thebodyshop:10013769",
-          "slot": "08:30",
-          "selection_source": "amazon_safe",
-          "market_demand_score": null,
-          "genre_label": "美容",
+          "genre_label": "キッチン用品",
           "genre_source": "product_category",
           "dual_coverage": null,
           "impressions": null,
@@ -262,47 +262,47 @@
       },
       "by_item": [
         {
-          "item_code": "auc-ulmax:10107790",
+          "item_code": "auc-ulmax:10180374",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "c-urban:10014684",
+          "item_code": "c-urban:10014388",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "cocodecow:10355230",
+          "item_code": "cocodecow:10831793",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "dmpl:10001452",
+          "item_code": "loveyours:10049229",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "gsk-prime:10004296",
+          "item_code": "murphyshop:10001552",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "jetprice:10285916",
+          "item_code": "tk-kosme:10001176",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "miraclim:10002777",
+          "item_code": "tk-kosme:10001398",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "skindesign:10002146",
+          "item_code": "tk-kosme:10001598",
           "impressions": null,
           "engagement": null
         },
         {
-          "item_code": "thebodyshop:10013769",
+          "item_code": "yacom-tokyo:10014584",
           "impressions": null,
           "engagement": null
         }
@@ -316,12 +316,24 @@
         },
         {
           "genre_label": "美容",
-          "count": 6,
+          "count": 4,
           "impressions_total": null,
           "engagement_total": null
         },
         {
           "genre_label": "食品",
+          "count": 1,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "家電",
+          "count": 1,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "キッチン用品",
           "count": 2,
           "impressions_total": null,
           "engagement_total": null
@@ -385,37 +397,45 @@
       "failed_total": 0,
       "by_item": [
         {
-          "item_code": "attenir:10000250"
+          "item_code": "aurelie-tokyo:10000061"
         },
         {
-          "item_code": "eleking:10048680"
+          "item_code": "bobbibrown:10001622"
         },
         {
-          "item_code": "jcrops:10008581"
+          "item_code": "bousaikan:10005326"
         },
         {
-          "item_code": "kitchenavi:10000419"
+          "item_code": "coconial:10003230"
         },
         {
-          "item_code": "larocheposay:10000039"
+          "item_code": "e-kit:10042679"
         },
         {
-          "item_code": "miraclim:10002777"
+          "item_code": "kouragumi:10000207"
         },
         {
-          "item_code": "mtgec-beauty:10002091"
+          "item_code": "roomy:10015766"
         },
         {
-          "item_code": "scope:10005932"
+          "item_code": "tk-kosme:10001176"
         }
       ],
       "by_genre": [
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 3
+          "count": 2
+        },
+        {
+          "genre_label": "日用品雑貨・文房具・手芸",
+          "count": 1
         },
         {
           "genre_label": "家電",
+          "count": 2
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
           "count": 1
         },
         {
@@ -423,17 +443,13 @@
           "count": 1
         },
         {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2
-        },
-        {
           "genre_label": "美容",
           "count": 1
         }
       ],
       "by_selection_source": {
-        "market": 6,
-        "explore": 1,
+        "market": 4,
+        "explore": 3,
         "amazon_safe": 1
       },
       "impressions_available": false,
@@ -540,9 +556,9 @@
     ],
     "tier_counts": {
       "keyword": 0,
-      "market": 8,
+      "market": 9,
       "rising": 0,
-      "explore": 7
+      "explore": 6
     },
     "extended": {
       "ranking_fetch_calls_expected": 12,
@@ -553,24 +569,24 @@
       "rank_velocity_avg": null,
       "by_genre_adopted": [
         {
-          "genre_label": "日用品雑貨・文房具・手芸",
+          "genre_label": "食品",
           "count": 2
         },
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 6
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
           "count": 3
         },
         {
-          "genre_label": "家電",
+          "genre_label": "日用品雑貨・文房具・手芸",
           "count": 2
         },
         {
-          "genre_label": "食品",
-          "count": 2
+          "genre_label": "家電",
+          "count": 3
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
+          "count": 5
         }
       ],
       "top_market_demand": [
@@ -654,9 +670,9 @@
       ],
       "tier_counts": {
         "keyword": 0,
-        "market": 8,
+        "market": 9,
         "rising": 0,
-        "explore": 7
+        "explore": 6
       },
       "market_ranking_available": true
     }
@@ -691,7 +707,7 @@
     "links_total": 107,
     "target_products_total": 1748,
     "buttons_live": 107,
-    "site_day": "2026-12-27",
+    "site_day": "2026-12-28",
     "new_matches_today": 0,
     "high_confidence_total": 66,
     "unmatched_total": 1641,

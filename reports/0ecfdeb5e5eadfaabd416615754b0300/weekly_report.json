@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T23:31:13.172703+09:00",
+  "generated_at": "2026-12-28T23:31:11.195346+09:00",
   "window_7d": {
     "date_range": [
-      "2026-12-21",
-      "2026-12-27"
+      "2026-12-22",
+      "2026-12-28"
     ],
     "days_with_data": 7,
     "x_posts_total": 63,
@@ -29,8 +29,8 @@
   },
   "window_14d": {
     "date_range": [
-      "2026-12-14",
-      "2026-12-27"
+      "2026-12-15",
+      "2026-12-28"
     ],
     "days_with_data": 14,
     "x_posts_total": 126,
@@ -55,17 +55,6 @@
     "amazon_conversion_rate_available": false
   },
   "daily_series": [
-    {
-      "date": "2026-12-14",
-      "x_posts": 9,
-      "x_success": 9,
-      "x_failed": 0,
-      "rakuten_sales": 0.0,
-      "rakuten_reward": 0.0,
-      "amazon_links_total": 107,
-      "amazon_raw_clicks": null,
-      "amazon_unique_clicks": null
-    },
     {
       "date": "2026-12-15",
       "x_posts": 9,
@@ -208,12 +197,23 @@
       "amazon_links_total": 107,
       "amazon_raw_clicks": null,
       "amazon_unique_clicks": null
+    },
+    {
+      "date": "2026-12-28",
+      "x_posts": 9,
+      "x_success": 9,
+      "x_failed": 0,
+      "rakuten_sales": 0.0,
+      "rakuten_reward": 0.0,
+      "amazon_links_total": 107,
+      "amazon_raw_clicks": null,
+      "amazon_unique_clicks": null
     }
   ],
   "extended_7d": {
     "date_range": [
-      "2026-12-21",
-      "2026-12-27"
+      "2026-12-22",
+      "2026-12-28"
     ],
     "days": 7,
     "x": {
@@ -264,51 +264,6 @@
         "engagement_total": null
       },
       "by_item": [
-        {
-          "item_code": "auc-ulmax:10163287",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "auc-ulmax:11499238",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "c-urban39:10007247",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "c-urban:10014807",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "cocodecow:10395611",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "f142069-odawara:10001585",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "kitchenavi:10000408",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "rouge-yao:10020190",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "yama-oatmeal-institute:10000024",
-          "impressions": null,
-          "engagement": null
-        },
         {
           "item_code": "anuajapan:10000450",
           "impressions": null,
@@ -578,12 +533,57 @@
           "item_code": "thebodyshop:10013769",
           "impressions": null,
           "engagement": null
+        },
+        {
+          "item_code": "auc-ulmax:10180374",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "c-urban:10014388",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "cocodecow:10831793",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "loveyours:10049229",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "murphyshop:10001552",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "tk-kosme:10001176",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "tk-kosme:10001398",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "tk-kosme:10001598",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "yacom-tokyo:10014584",
+          "impressions": null,
+          "engagement": null
         }
       ],
       "by_genre": [
         {
-          "genre_label": "家電",
-          "count": 12,
+          "genre_label": "美容・コスメ・香水",
+          "count": 1,
           "impressions_total": null,
           "engagement_total": null
         },
@@ -594,32 +594,32 @@
           "engagement_total": null
         },
         {
+          "genre_label": "家電",
+          "count": 12,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
           "genre_label": "美容",
           "count": 23,
           "impressions_total": null,
           "engagement_total": null
         },
         {
-          "genre_label": "食品",
-          "count": 6,
-          "impressions_total": null,
-          "engagement_total": null
-        },
-        {
           "genre_label": "キッチン用品・食器・調理器具",
-          "count": 2,
-          "impressions_total": null,
-          "engagement_total": null
-        },
-        {
-          "genre_label": "美容・コスメ・香水",
           "count": 1,
           "impressions_total": null,
           "engagement_total": null
         },
         {
+          "genre_label": "食品",
+          "count": 5,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
           "genre_label": "キッチン用品",
-          "count": 9,
+          "count": 11,
           "impressions_total": null,
           "engagement_total": null
         },
@@ -643,31 +643,31 @@
         }
       ],
       "by_selection_source": {
-        "amazon_safe": {
-          "count": 51,
+        "market": {
+          "count": 10,
           "impressions_total": null,
           "engagement_total": null
         },
-        "market": {
-          "count": 12,
+        "amazon_safe": {
+          "count": 53,
           "impressions_total": null,
           "engagement_total": null
         }
       },
       "by_market_demand_band": [
         {
+          "band": "60-80",
+          "count": 9,
+          "impressions_total": null
+        },
+        {
           "band": "unknown",
-          "count": 51,
+          "count": 53,
           "impressions_total": null
         },
         {
           "band": "40-60",
-          "count": 2,
-          "impressions_total": null
-        },
-        {
-          "band": "60-80",
-          "count": 10,
+          "count": 1,
           "impressions_total": null
         }
       ]
@@ -700,28 +700,28 @@
       "failed_total": 4,
       "by_genre": [
         {
-          "genre_label": "家電",
-          "count": 12
-        },
-        {
-          "genre_label": "全ジャンル",
-          "count": 5
-        },
-        {
-          "genre_label": "食品",
-          "count": 8
-        },
-        {
-          "genre_label": "美容",
-          "count": 8
-        },
-        {
           "genre_label": "日用品雑貨・文房具・手芸",
           "count": 9
         },
         {
+          "genre_label": "全ジャンル",
+          "count": 4
+        },
+        {
+          "genre_label": "家電",
+          "count": 13
+        },
+        {
           "genre_label": "美容・コスメ・香水",
+          "count": 8
+        },
+        {
+          "genre_label": "食品",
           "count": 6
+        },
+        {
+          "genre_label": "美容",
+          "count": 7
         },
         {
           "genre_label": "キッチン用品",
@@ -729,20 +729,20 @@
         },
         {
           "genre_label": "キッチン用品・食器・調理器具",
-          "count": 3
+          "count": 4
         }
       ],
       "by_selection_source": {
-        "amazon_safe": {
+        "explore": {
           "count": 0
         },
         "market": {
           "count": 0
         },
-        "explore": {
+        "rising": {
           "count": 0
         },
-        "rising": {
+        "amazon_safe": {
           "count": 0
         }
       },
@@ -779,41 +779,41 @@
       "rank_velocity_avg": null,
       "tier_counts_total": {
         "keyword": 0,
-        "market": 62,
-        "rising": 9,
-        "explore": 34
+        "market": 63,
+        "rising": 5,
+        "explore": 37
       },
       "by_genre_adopted": [
         {
-          "genre_label": "unknown",
-          "count": 17
-        },
-        {
-          "genre_label": "家電",
-          "count": 15
-        },
-        {
-          "genre_label": "食品",
-          "count": 20
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 10
+          "genre_label": "美容・コスメ・香水",
+          "count": 25
         },
         {
           "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 20
+          "count": 21
         },
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 23
+          "genre_label": "unknown",
+          "count": 11
+        },
+        {
+          "genre_label": "家電",
+          "count": 17
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
+          "count": 14
+        },
+        {
+          "genre_label": "食品",
+          "count": 17
         }
       ]
     },
     "first_half": {
       "date_range": [
-        "2026-12-21",
-        "2026-12-24"
+        "2026-12-22",
+        "2026-12-25"
       ],
       "days": 4,
       "x": {
@@ -864,51 +864,6 @@
           "engagement_total": null
         },
         "by_item": [
-          {
-            "item_code": "auc-ulmax:10163287",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "auc-ulmax:11499238",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "c-urban39:10007247",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "c-urban:10014807",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "cocodecow:10395611",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "f142069-odawara:10001585",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "kitchenavi:10000408",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "rouge-yao:10020190",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "yama-oatmeal-institute:10000024",
-            "impressions": null,
-            "engagement": null
-          },
           {
             "item_code": "anuajapan:10000450",
             "impressions": null,
@@ -1043,39 +998,54 @@
             "item_code": "vesync:10000022",
             "impressions": null,
             "engagement": null
+          },
+          {
+            "item_code": "a-price:10783843",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:10180369",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:10180372",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "fracora:10000002",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "goods-live:10000228",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "heartdrop:11652412",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "k-style:10001777",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "panasonic-store:10000020",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "roomy:10015932",
+            "impressions": null,
+            "engagement": null
           }
         ],
         "by_genre": [
-          {
-            "genre_label": "家電",
-            "count": 9,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "生活用品",
-            "count": 2,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "美容",
-            "count": 8,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "食品",
-            "count": 4,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "キッチン用品・食器・調理器具",
-            "count": 2,
-            "impressions_total": null,
-            "engagement_total": null
-          },
           {
             "genre_label": "美容・コスメ・香水",
             "count": 1,
@@ -1083,8 +1053,38 @@
             "engagement_total": null
           },
           {
-            "genre_label": "キッチン用品",
+            "genre_label": "生活用品",
+            "count": 4,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "家電",
+            "count": 10,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "美容",
             "count": 6,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
+            "count": 1,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "食品",
+            "count": 2,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "キッチン用品",
+            "count": 8,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -1108,31 +1108,31 @@
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
-            "count": 25,
+          "market": {
+            "count": 10,
             "impressions_total": null,
             "engagement_total": null
           },
-          "market": {
-            "count": 11,
+          "amazon_safe": {
+            "count": 26,
             "impressions_total": null,
             "engagement_total": null
           }
         },
         "by_market_demand_band": [
           {
+            "band": "60-80",
+            "count": 9,
+            "impressions_total": null
+          },
+          {
             "band": "unknown",
-            "count": 25,
+            "count": 26,
             "impressions_total": null
           },
           {
             "band": "40-60",
             "count": 1,
-            "impressions_total": null
-          },
-          {
-            "band": "60-80",
-            "count": 10,
             "impressions_total": null
           }
         ]
@@ -1141,69 +1141,73 @@
         "days_with_extended_data": 4,
         "slot_counts": {
           "09:00": {
-            "attempted": 12,
+            "attempted": 13,
             "success": 12,
-            "failed": 0
+            "failed": 1
           },
           "12:30": {
-            "attempted": 12,
+            "attempted": 13,
             "success": 12,
-            "failed": 0
+            "failed": 1
           },
           "17:00": {
             "attempted": 8,
-            "success": 8,
-            "failed": 0
+            "success": 7,
+            "failed": 1
           },
           "20:15": {
-            "attempted": 0,
+            "attempted": 1,
             "success": 0,
-            "failed": 0
+            "failed": 1
           }
         },
-        "success_total": 32,
-        "failed_total": 0,
+        "success_total": 31,
+        "failed_total": 4,
         "by_genre": [
-          {
-            "genre_label": "家電",
-            "count": 8
-          },
-          {
-            "genre_label": "全ジャンル",
-            "count": 5
-          },
-          {
-            "genre_label": "食品",
-            "count": 5
-          },
-          {
-            "genre_label": "美容",
-            "count": 4
-          },
           {
             "genre_label": "日用品雑貨・文房具・手芸",
             "count": 5
           },
           {
+            "genre_label": "全ジャンル",
+            "count": 4
+          },
+          {
+            "genre_label": "家電",
+            "count": 9
+          },
+          {
             "genre_label": "美容・コスメ・香水",
+            "count": 3
+          },
+          {
+            "genre_label": "食品",
             "count": 2
           },
           {
-            "genre_label": "キッチン用品",
+            "genre_label": "美容",
             "count": 3
+          },
+          {
+            "genre_label": "キッチン用品",
+            "count": 4
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
+            "count": 1
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
+          "explore": {
             "count": 0
           },
           "market": {
             "count": 0
           },
-          "explore": {
+          "rising": {
             "count": 0
           },
-          "rising": {
+          "amazon_safe": {
             "count": 0
           }
         },
@@ -1240,42 +1244,42 @@
         "rank_velocity_avg": null,
         "tier_counts_total": {
           "keyword": 0,
-          "market": 37,
-          "rising": 9,
-          "explore": 14
+          "market": 38,
+          "rising": 5,
+          "explore": 17
         },
         "by_genre_adopted": [
           {
-            "genre_label": "unknown",
-            "count": 16
-          },
-          {
-            "genre_label": "家電",
-            "count": 9
-          },
-          {
-            "genre_label": "食品",
+            "genre_label": "美容・コスメ・香水",
             "count": 12
           },
           {
-            "genre_label": "キッチン用品・食器・調理器具",
-            "count": 3
-          },
-          {
             "genre_label": "日用品雑貨・文房具・手芸",
+            "count": 13
+          },
+          {
+            "genre_label": "unknown",
             "count": 10
           },
           {
-            "genre_label": "美容・コスメ・香水",
-            "count": 10
+            "genre_label": "家電",
+            "count": 11
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
+            "count": 5
+          },
+          {
+            "genre_label": "食品",
+            "count": 9
           }
         ]
       }
     },
     "second_half": {
       "date_range": [
-        "2026-12-25",
-        "2026-12-27"
+        "2026-12-26",
+        "2026-12-28"
       ],
       "days": 3,
       "x": {
@@ -1326,51 +1330,6 @@
           "engagement_total": null
         },
         "by_item": [
-          {
-            "item_code": "a-price:10783843",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "auc-ulmax:10180369",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "auc-ulmax:10180372",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "fracora:10000002",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "goods-live:10000228",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "heartdrop:11652412",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "k-style:10001777",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "panasonic-store:10000020",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "roomy:10015932",
-            "impressions": null,
-            "engagement": null
-          },
           {
             "item_code": "beautylife-store:10000007",
             "impressions": null,
@@ -1460,24 +1419,57 @@
             "item_code": "thebodyshop:10013769",
             "impressions": null,
             "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:10180374",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "c-urban:10014388",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "cocodecow:10831793",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "loveyours:10049229",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "murphyshop:10001552",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001176",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001398",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001598",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "yacom-tokyo:10014584",
+            "impressions": null,
+            "engagement": null
           }
         ],
         "by_genre": [
           {
-            "genre_label": "家電",
-            "count": 3,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "生活用品",
-            "count": 4,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
             "genre_label": "美容",
-            "count": 15,
+            "count": 17,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -1488,33 +1480,35 @@
             "engagement_total": null
           },
           {
-            "genre_label": "食品",
+            "genre_label": "家電",
             "count": 2,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "生活用品",
+            "count": 2,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "食品",
+            "count": 3,
             "impressions_total": null,
             "engagement_total": null
           }
         ],
         "by_selection_source": {
-          "market": {
-            "count": 1,
-            "impressions_total": null,
-            "engagement_total": null
-          },
           "amazon_safe": {
-            "count": 26,
+            "count": 27,
             "impressions_total": null,
             "engagement_total": null
           }
         },
         "by_market_demand_band": [
           {
-            "band": "40-60",
-            "count": 1,
-            "impressions_total": null
-          },
-          {
             "band": "unknown",
-            "count": 26,
+            "count": 27,
             "impressions_total": null
           }
         ]
@@ -1523,35 +1517,31 @@
         "days_with_extended_data": 3,
         "slot_counts": {
           "09:00": {
-            "attempted": 10,
+            "attempted": 9,
             "success": 9,
-            "failed": 1
+            "failed": 0
           },
           "12:30": {
-            "attempted": 10,
+            "attempted": 9,
             "success": 9,
-            "failed": 1
+            "failed": 0
           },
           "17:00": {
             "attempted": 6,
-            "success": 5,
-            "failed": 1
+            "success": 6,
+            "failed": 0
           },
           "20:15": {
-            "attempted": 1,
+            "attempted": 0,
             "success": 0,
-            "failed": 1
+            "failed": 0
           }
         },
-        "success_total": 23,
-        "failed_total": 4,
+        "success_total": 24,
+        "failed_total": 0,
         "by_genre": [
           {
-            "genre_label": "家電",
-            "count": 4
-          },
-          {
-            "genre_label": "日用品雑貨・文房具・手芸",
+            "genre_label": "食品",
             "count": 4
           },
           {
@@ -1559,19 +1549,19 @@
             "count": 4
           },
           {
-            "genre_label": "キッチン用品",
-            "count": 1
-          },
-          {
-            "genre_label": "キッチン用品・食器・調理器具",
-            "count": 3
-          },
-          {
-            "genre_label": "美容・コスメ・香水",
+            "genre_label": "日用品雑貨・文房具・手芸",
             "count": 4
           },
           {
-            "genre_label": "食品",
+            "genre_label": "家電",
+            "count": 4
+          },
+          {
+            "genre_label": "美容・コスメ・香水",
+            "count": 5
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
             "count": 3
           }
         ],
@@ -1616,20 +1606,8 @@
         },
         "by_genre_adopted": [
           {
-            "genre_label": "家電",
-            "count": 6
-          },
-          {
-            "genre_label": "日用品雑貨・文房具・手芸",
-            "count": 10
-          },
-          {
             "genre_label": "食品",
             "count": 8
-          },
-          {
-            "genre_label": "キッチン用品・食器・調理器具",
-            "count": 7
           },
           {
             "genre_label": "美容・コスメ・香水",
@@ -1638,6 +1616,18 @@
           {
             "genre_label": "unknown",
             "count": 1
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
+            "count": 9
+          },
+          {
+            "genre_label": "日用品雑貨・文房具・手芸",
+            "count": 8
+          },
+          {
+            "genre_label": "家電",
+            "count": 6
           }
         ]
       }
@@ -1645,8 +1635,8 @@
   },
   "extended_14d": {
     "date_range": [
-      "2026-12-14",
-      "2026-12-27"
+      "2026-12-15",
+      "2026-12-28"
     ],
     "days": 14,
     "x": {
@@ -1697,51 +1687,6 @@
         "engagement_total": null
       },
       "by_item": [
-        {
-          "item_code": "auc-ulmax:11504014",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "dmpl:10008945",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "heartdrop:12348505",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "ismism:10000884",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "nyshop:10063508",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "sanada:10088833",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "tsjahop:10056650",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "unibizonlinestore:10000283",
-          "impressions": null,
-          "engagement": null
-        },
-        {
-          "item_code": "vlab:10001504",
-          "impressions": null,
-          "engagement": null
-        },
         {
           "item_code": "dajie:10000000",
           "impressions": null,
@@ -2063,6 +2008,26 @@
           "engagement": null
         },
         {
+          "item_code": "auc-ulmax:11504014",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "dmpl:10008945",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "heartdrop:12348505",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "ismism:10000884",
+          "impressions": null,
+          "engagement": null
+        },
+        {
           "item_code": "kitchenavi:10000414",
           "impressions": null,
           "engagement": null
@@ -2073,36 +2038,47 @@
           "engagement": null
         },
         {
+          "item_code": "nyshop:10063508",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "tsjahop:10056650",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "sanada:10088833",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "unibizonlinestore:10000283",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "vlab:10001504",
+          "impressions": null,
+          "engagement": null
+        },
+        {
           "item_code": "f141305-kawasaki:10001638",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "loveyours:10049229",
+          "impressions": null,
+          "engagement": null
+        },
+        {
+          "item_code": "tk-kosme:10001176",
           "impressions": null,
           "engagement": null
         }
       ],
       "by_genre": [
-        {
-          "genre_label": "生活用品",
-          "count": 13,
-          "impressions_total": null,
-          "engagement_total": null
-        },
-        {
-          "genre_label": "家電",
-          "count": 23,
-          "impressions_total": null,
-          "engagement_total": null
-        },
-        {
-          "genre_label": "美容",
-          "count": 46,
-          "impressions_total": null,
-          "engagement_total": null
-        },
-        {
-          "genre_label": "キッチン用品",
-          "count": 20,
-          "impressions_total": null,
-          "engagement_total": null
-        },
         {
           "genre_label": "日用品雑貨・文房具・手芸",
           "count": 3,
@@ -2111,7 +2087,7 @@
         },
         {
           "genre_label": "食品",
-          "count": 10,
+          "count": 11,
           "impressions_total": null,
           "engagement_total": null
         },
@@ -2122,14 +2098,38 @@
           "engagement_total": null
         },
         {
+          "genre_label": "家電",
+          "count": 20,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
           "genre_label": "キッチン用品・食器・調理器具",
           "count": 3,
           "impressions_total": null,
           "engagement_total": null
         },
         {
+          "genre_label": "美容",
+          "count": 48,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "キッチン用品",
+          "count": 20,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
           "genre_label": "unknown",
           "count": 2,
+          "impressions_total": null,
+          "engagement_total": null
+        },
+        {
+          "genre_label": "生活用品",
+          "count": 13,
           "impressions_total": null,
           "engagement_total": null
         },
@@ -2141,13 +2141,13 @@
         }
       ],
       "by_selection_source": {
-        "amazon_safe": {
-          "count": 103,
+        "market": {
+          "count": 22,
           "impressions_total": null,
           "engagement_total": null
         },
-        "market": {
-          "count": 22,
+        "amazon_safe": {
+          "count": 103,
           "impressions_total": null,
           "engagement_total": null
         },
@@ -2159,13 +2159,13 @@
       },
       "by_market_demand_band": [
         {
-          "band": "unknown",
-          "count": 103,
+          "band": "60-80",
+          "count": 19,
           "impressions_total": null
         },
         {
-          "band": "60-80",
-          "count": 19,
+          "band": "unknown",
+          "count": 103,
           "impressions_total": null
         },
         {
@@ -2203,40 +2203,40 @@
       "failed_total": 4,
       "by_genre": [
         {
-          "genre_label": "生活用品",
-          "count": 4
-        },
-        {
           "genre_label": "家電",
-          "count": 20
-        },
-        {
-          "genre_label": "美容",
           "count": 19
         },
         {
-          "genre_label": "キッチン用品",
-          "count": 9
-        },
-        {
           "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 16
+          "count": 17
         },
         {
           "genre_label": "食品",
-          "count": 16
+          "count": 17
         },
         {
           "genre_label": "キッチン用品・食器・調理器具",
-          "count": 7
+          "count": 8
         },
         {
           "genre_label": "美容・コスメ・香水",
-          "count": 13
+          "count": 15
         },
         {
           "genre_label": "unknown",
           "count": 1
+        },
+        {
+          "genre_label": "生活用品",
+          "count": 3
+        },
+        {
+          "genre_label": "美容",
+          "count": 18
+        },
+        {
+          "genre_label": "キッチン用品",
+          "count": 7
         },
         {
           "genre_label": "全ジャンル",
@@ -2244,16 +2244,16 @@
         }
       ],
       "by_selection_source": {
-        "amazon_safe": {
+        "market": {
           "count": 0
         },
         "explore": {
           "count": 0
         },
-        "market": {
+        "rising": {
           "count": 0
         },
-        "rising": {
+        "amazon_safe": {
           "count": 0
         }
       },
@@ -2262,23 +2262,23 @@
     },
     "room": {
       "days_with_extended_data": 14,
-      "candidate_total": 7,
+      "candidate_total": 5,
       "approved_total": 0,
       "completed_total": 0,
       "candidate_to_completed_rate": 0.0,
       "rising_count_total": 0,
       "by_genre": [
         {
+          "genre_label": "食品",
+          "count": 2
+        },
+        {
           "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 3
+          "count": 2
         },
         {
           "genre_label": "家電",
-          "count": 2
-        },
-        {
-          "genre_label": "食品",
-          "count": 2
+          "count": 1
         }
       ],
       "by_selection_source": {
@@ -2290,16 +2290,12 @@
         }
       },
       "market_demand_score_list": [
-        39.19,
-        39.34,
         38.88,
         38.64,
         37.9,
         37.86
       ],
       "rank_list": [
-        25,
-        26,
         25,
         20,
         17,
@@ -2315,41 +2311,41 @@
       "rank_velocity_avg": null,
       "tier_counts_total": {
         "keyword": 0,
-        "market": 125,
-        "rising": 14,
-        "explore": 71
+        "market": 126,
+        "rising": 10,
+        "explore": 74
       },
       "by_genre_adopted": [
         {
-          "genre_label": "美容・コスメ・香水",
-          "count": 48
+          "genre_label": "家電",
+          "count": 34
         },
         {
           "genre_label": "日用品雑貨・文房具・手芸",
-          "count": 41
-        },
-        {
-          "genre_label": "unknown",
-          "count": 28
-        },
-        {
-          "genre_label": "家電",
-          "count": 32
-        },
-        {
-          "genre_label": "キッチン用品・食器・調理器具",
-          "count": 24
+          "count": 39
         },
         {
           "genre_label": "食品",
           "count": 37
+        },
+        {
+          "genre_label": "unknown",
+          "count": 23
+        },
+        {
+          "genre_label": "キッチン用品・食器・調理器具",
+          "count": 28
+        },
+        {
+          "genre_label": "美容・コスメ・香水",
+          "count": 49
         }
       ]
     },
     "first_half": {
       "date_range": [
-        "2026-12-14",
-        "2026-12-20"
+        "2026-12-15",
+        "2026-12-21"
       ],
       "days": 7,
       "x": {
@@ -2400,51 +2396,6 @@
           "engagement_total": null
         },
         "by_item": [
-          {
-            "item_code": "auc-ulmax:11504014",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "dmpl:10008945",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "heartdrop:12348505",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "ismism:10000884",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "nyshop:10063508",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "sanada:10088833",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "tsjahop:10056650",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "unibizonlinestore:10000283",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "vlab:10001504",
-            "impressions": null,
-            "engagement": null
-          },
           {
             "item_code": "dajie:10000000",
             "impressions": null,
@@ -2714,33 +2665,54 @@
             "item_code": "yacom-tokyo:10014584",
             "impressions": null,
             "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:10163287",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:11499238",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "c-urban39:10007247",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "c-urban:10014807",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "cocodecow:10395611",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "f142069-odawara:10001585",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "kitchenavi:10000408",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "rouge-yao:10020190",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "yama-oatmeal-institute:10000024",
+            "impressions": null,
+            "engagement": null
           }
         ],
         "by_genre": [
-          {
-            "genre_label": "生活用品",
-            "count": 7,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "家電",
-            "count": 11,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "美容",
-            "count": 23,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "キッチン用品",
-            "count": 11,
-            "impressions_total": null,
-            "engagement_total": null
-          },
           {
             "genre_label": "日用品雑貨・文房具・手芸",
             "count": 2,
@@ -2749,7 +2721,7 @@
           },
           {
             "genre_label": "食品",
-            "count": 4,
+            "count": 6,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -2760,8 +2732,26 @@
             "engagement_total": null
           },
           {
+            "genre_label": "家電",
+            "count": 8,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
             "genre_label": "キッチン用品・食器・調理器具",
-            "count": 1,
+            "count": 2,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "美容",
+            "count": 25,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
+            "genre_label": "キッチン用品",
+            "count": 9,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -2770,16 +2760,22 @@
             "count": 1,
             "impressions_total": null,
             "engagement_total": null
+          },
+          {
+            "genre_label": "生活用品",
+            "count": 7,
+            "impressions_total": null,
+            "engagement_total": null
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
-            "count": 52,
+          "market": {
+            "count": 12,
             "impressions_total": null,
             "engagement_total": null
           },
-          "market": {
-            "count": 10,
+          "amazon_safe": {
+            "count": 50,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -2791,18 +2787,18 @@
         },
         "by_market_demand_band": [
           {
-            "band": "unknown",
-            "count": 52,
+            "band": "60-80",
+            "count": 10,
             "impressions_total": null
           },
           {
-            "band": "60-80",
-            "count": 9,
+            "band": "unknown",
+            "count": 50,
             "impressions_total": null
           },
           {
             "band": "40-60",
-            "count": 2,
+            "count": 3,
             "impressions_total": null
           }
         ]
@@ -2835,28 +2831,16 @@
         "failed_total": 0,
         "by_genre": [
           {
-            "genre_label": "生活用品",
-            "count": 4
-          },
-          {
             "genre_label": "家電",
-            "count": 8
-          },
-          {
-            "genre_label": "美容",
-            "count": 11
-          },
-          {
-            "genre_label": "キッチン用品",
-            "count": 5
+            "count": 6
           },
           {
             "genre_label": "日用品雑貨・文房具・手芸",
-            "count": 7
+            "count": 8
           },
           {
             "genre_label": "食品",
-            "count": 8
+            "count": 11
           },
           {
             "genre_label": "キッチン用品・食器・調理器具",
@@ -2871,21 +2855,33 @@
             "count": 1
           },
           {
+            "genre_label": "生活用品",
+            "count": 3
+          },
+          {
+            "genre_label": "美容",
+            "count": 11
+          },
+          {
+            "genre_label": "キッチン用品",
+            "count": 3
+          },
+          {
             "genre_label": "全ジャンル",
-            "count": 1
+            "count": 2
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
+          "market": {
             "count": 0
           },
           "explore": {
             "count": 0
           },
-          "market": {
+          "rising": {
             "count": 0
           },
-          "rising": {
+          "amazon_safe": {
             "count": 0
           }
         },
@@ -2894,22 +2890,18 @@
       },
       "room": {
         "days_with_extended_data": 7,
-        "candidate_total": 6,
+        "candidate_total": 4,
         "approved_total": 0,
         "completed_total": 0,
         "candidate_to_completed_rate": 0.0,
         "rising_count_total": 0,
         "by_genre": [
           {
-            "genre_label": "日用品雑貨・文房具・手芸",
-            "count": 3
-          },
-          {
-            "genre_label": "家電",
-            "count": 1
-          },
-          {
             "genre_label": "食品",
+            "count": 2
+          },
+          {
+            "genre_label": "日用品雑貨・文房具・手芸",
             "count": 2
           }
         ],
@@ -2919,16 +2911,12 @@
           }
         },
         "market_demand_score_list": [
-          39.19,
-          39.34,
           38.88,
           38.64,
           37.9,
           37.86
         ],
         "rank_list": [
-          25,
-          26,
           25,
           20,
           17,
@@ -2950,36 +2938,36 @@
         },
         "by_genre_adopted": [
           {
-            "genre_label": "美容・コスメ・香水",
-            "count": 25
+            "genre_label": "家電",
+            "count": 17
           },
           {
             "genre_label": "日用品雑貨・文房具・手芸",
-            "count": 21
+            "count": 18
+          },
+          {
+            "genre_label": "食品",
+            "count": 20
           },
           {
             "genre_label": "unknown",
-            "count": 11
-          },
-          {
-            "genre_label": "家電",
-            "count": 17
+            "count": 12
           },
           {
             "genre_label": "キッチン用品・食器・調理器具",
             "count": 14
           },
           {
-            "genre_label": "食品",
-            "count": 17
+            "genre_label": "美容・コスメ・香水",
+            "count": 24
           }
         ]
       }
     },
     "second_half": {
       "date_range": [
-        "2026-12-21",
-        "2026-12-27"
+        "2026-12-22",
+        "2026-12-28"
       ],
       "days": 7,
       "x": {
@@ -3030,51 +3018,6 @@
           "engagement_total": null
         },
         "by_item": [
-          {
-            "item_code": "auc-ulmax:10163287",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "auc-ulmax:11499238",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "c-urban39:10007247",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "c-urban:10014807",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "cocodecow:10395611",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "f142069-odawara:10001585",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "kitchenavi:10000408",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "rouge-yao:10020190",
-            "impressions": null,
-            "engagement": null
-          },
-          {
-            "item_code": "yama-oatmeal-institute:10000024",
-            "impressions": null,
-            "engagement": null
-          },
           {
             "item_code": "anuajapan:10000450",
             "impressions": null,
@@ -3344,12 +3287,57 @@
             "item_code": "thebodyshop:10013769",
             "impressions": null,
             "engagement": null
+          },
+          {
+            "item_code": "auc-ulmax:10180374",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "c-urban:10014388",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "cocodecow:10831793",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "loveyours:10049229",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "murphyshop:10001552",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001176",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001398",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "tk-kosme:10001598",
+            "impressions": null,
+            "engagement": null
+          },
+          {
+            "item_code": "yacom-tokyo:10014584",
+            "impressions": null,
+            "engagement": null
           }
         ],
         "by_genre": [
           {
-            "genre_label": "家電",
-            "count": 12,
+            "genre_label": "美容・コスメ・香水",
+            "count": 1,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -3360,32 +3348,32 @@
             "engagement_total": null
           },
           {
+            "genre_label": "家電",
+            "count": 12,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
             "genre_label": "美容",
             "count": 23,
             "impressions_total": null,
             "engagement_total": null
           },
           {
-            "genre_label": "食品",
-            "count": 6,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
             "genre_label": "キッチン用品・食器・調理器具",
-            "count": 2,
-            "impressions_total": null,
-            "engagement_total": null
-          },
-          {
-            "genre_label": "美容・コスメ・香水",
             "count": 1,
             "impressions_total": null,
             "engagement_total": null
           },
           {
+            "genre_label": "食品",
+            "count": 5,
+            "impressions_total": null,
+            "engagement_total": null
+          },
+          {
             "genre_label": "キッチン用品",
-            "count": 9,
+            "count": 11,
             "impressions_total": null,
             "engagement_total": null
           },
@@ -3409,31 +3397,31 @@
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
-            "count": 51,
+          "market": {
+            "count": 10,
             "impressions_total": null,
             "engagement_total": null
           },
-          "market": {
-            "count": 12,
+          "amazon_safe": {
+            "count": 53,
             "impressions_total": null,
             "engagement_total": null
           }
         },
         "by_market_demand_band": [
           {
+            "band": "60-80",
+            "count": 9,
+            "impressions_total": null
+          },
+          {
             "band": "unknown",
-            "count": 51,
+            "count": 53,
             "impressions_total": null
           },
           {
             "band": "40-60",
-            "count": 2,
-            "impressions_total": null
-          },
-          {
-            "band": "60-80",
-            "count": 10,
+            "count": 1,
             "impressions_total": null
           }
         ]
@@ -3466,28 +3454,28 @@
         "failed_total": 4,
         "by_genre": [
           {
-            "genre_label": "家電",
-            "count": 12
-          },
-          {
-            "genre_label": "全ジャンル",
-            "count": 5
-          },
-          {
-            "genre_label": "食品",
-            "count": 8
-          },
-          {
-            "genre_label": "美容",
-            "count": 8
-          },
-          {
             "genre_label": "日用品雑貨・文房具・手芸",
             "count": 9
           },
           {
+            "genre_label": "全ジャンル",
+            "count": 4
+          },
+          {
+            "genre_label": "家電",
+            "count": 13
+          },
+          {
             "genre_label": "美容・コスメ・香水",
+            "count": 8
+          },
+          {
+            "genre_label": "食品",
             "count": 6
+          },
+          {
+            "genre_label": "美容",
+            "count": 7
           },
           {
             "genre_label": "キッチン用品",
@@ -3495,20 +3483,20 @@
           },
           {
             "genre_label": "キッチン用品・食器・調理器具",
-            "count": 3
+            "count": 4
           }
         ],
         "by_selection_source": {
-          "amazon_safe": {
+          "explore": {
             "count": 0
           },
           "market": {
             "count": 0
           },
-          "explore": {
+          "rising": {
             "count": 0
           },
-          "rising": {
+          "amazon_safe": {
             "count": 0
           }
         },
@@ -3545,34 +3533,34 @@
         "rank_velocity_avg": null,
         "tier_counts_total": {
           "keyword": 0,
-          "market": 62,
-          "rising": 9,
-          "explore": 34
+          "market": 63,
+          "rising": 5,
+          "explore": 37
         },
         "by_genre_adopted": [
           {
-            "genre_label": "unknown",
-            "count": 17
-          },
-          {
-            "genre_label": "家電",
-            "count": 15
-          },
-          {
-            "genre_label": "食品",
-            "count": 20
-          },
-          {
-            "genre_label": "キッチン用品・食器・調理器具",
-            "count": 10
+            "genre_label": "美容・コスメ・香水",
+            "count": 25
           },
           {
             "genre_label": "日用品雑貨・文房具・手芸",
-            "count": 20
+            "count": 21
           },
           {
-            "genre_label": "美容・コスメ・香水",
-            "count": 23
+            "genre_label": "unknown",
+            "count": 11
+          },
+          {
+            "genre_label": "家電",
+            "count": 17
+          },
+          {
+            "genre_label": "キッチン用品・食器・調理器具",
+            "count": 14
+          },
+          {
+            "genre_label": "食品",
+            "count": 17
           }
         ]
       }
